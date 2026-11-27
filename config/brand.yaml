@@ -1,0 +1,164 @@
+# ─────────────────────────────────────────────────────────────
+#  BRAND BRIEF — the AI writes every post from this file.
+# ─────────────────────────────────────────────────────────────
+
+business:
+  name: "Abigail Tetteh Botchway | The Teaching Lab"
+  owner_name: "Abigail Tetteh Botchway"
+  # The handle printed on every slide. Change this one line if you rename your Instagram account.
+  instagram_handle: "@theteaching.lab"
+  credentials: "Head of Science with 9 years' experience in UK secondary schools"
+  positioning: "THE go-to person for modern-day teaching without the stress"
+  brand_transition: >
+    Moving from posting as "The Teaching Lab" to posting personally as Abigail Tetteh Botchway.
+    Write in first person as Abigail, a real Head of Science sharing what works in her school.
+    The Teaching Lab is the name of her resource shop.
+  offer: "Time-saving, editable teaching resources for GCSE Science, plus 1:1 coaching calls"
+  price_point: "budget"     # most products £2.49–£9.99 — an easy yes for a teacher
+  description: >
+    I help science teachers and middle leaders cut their workload and run calm, organised
+    classrooms and departments, with ready-to-use systems, templates and resources
+    built and tested in a real UK secondary science department.
+  audience: >
+    UK secondary teachers. Heads of department and middle leaders are the main buyers.
+    Also ECTs, trainees and science teachers.
+  pain_points:
+    - "Workload: planning, resourcing and admin spilling into evenings and weekends"
+    - "Middle leaders leading change in their department without burning out themselves or their team"
+    - "Data that gets collected but never turns into action (data meetings, class profiles, APS)"
+    - "ECTs and trainees overwhelmed by lesson planning and behaviour routines"
+    - "GCSE students who can't revise or answer exam questions independently"
+  outcomes:
+    - "Hours saved each week with editable, ready-to-use templates"
+    - "Department systems that run consistently without constant chasing"
+    - "Data meetings and class profiles that actually change what happens in lessons and raise APS"
+    - "Calm classroom routines that students follow"
+    - "Students who revise effectively with Cornell notes and modelled exam answers"
+  topics:                   # the themes you want to be known for
+    - "Workload solutions"
+    - "Middle leadership: leading change in your department"
+    - "Classroom systems and routines"
+    - "Organisation systems: digital planners, department admin"
+    - "Using data to drive improvement: data analysis tools, data meeting templates, class profiles, APS"
+    - "GCSE Science teaching and revision: Cornell notes, modelled exam answers, command words"
+    - "ECT and trainee support"
+    - "Science curriculum updates and teacher development (only from current_updates below)"
+  proof:                    # real comments from teachers (quote them anonymously, never by username)
+    - "A teacher on Instagram: 'These are great, they work!'"
+    - "A teacher on Instagram: 'This is what I do! Think I got it from one of these vids as an idea. Helps so much with my Y10 classes.'"
+    - "A teacher shared her own version of a routine from my videos: pencils between pages, books closed, and from the first weeks of school, 'when someone is talking, hands in lap and eyes on them. Of course, some grace is given, but so far so good.'"
+  voice: >
+    Calm, practical, experienced Head of Science talking to colleagues. Warm but no-nonsense.
+    Short declarative sentences. Specific and concrete, no fluff. British spelling.
+    No emojis on slides, at most one in captions. Reframes common assumptions
+    ("Front and centre is not a punishment zone."). Every post must give the reader
+    something they can use tomorrow.
+  avoid:
+    - "Any post that doesn't give educators real value or a solution"
+    - "Inventing statistics, research findings, curriculum or policy changes, students or testimonials"
+    - "Naming or identifying real students, schools or the commenters quoted in proof"
+    - "Criticising teachers or schools, hustle language, or hype"
+    - "Hard-selling. Value first; products are offered as the shortcut, never pushed."
+
+# Your Payhip shop. Paid and free products all live here.
+links:
+  booking: "https://payhip.com/u1786661923491585147468"       # coaching call + paid products
+  lead_magnet: "https://payhip.com/u1786661923491585147468"   # free resources
+  website: "https://payhip.com/u1786661923491585147468"
+
+# The AI may feature these by exact name (never with made-up prices or products).
+# Optional: paste each product's own Payhip link into `url` so clicks land
+# directly on that product (and you can see which product each post sells).
+products:
+  - { name: "Editable Cornell Notes Toolkit | GCSE Science Teacher Edition", price: "£9.99", for: "science teachers, revision", url: "https://payhip.com/b/YGq4p" }
+  - { name: "ECT Rescue Resource – Lesson Template", price: "£9.99", for: "ECTs and trainees, lesson planning", url: "https://payhip.com/b/Uali0" }
+  - { name: "Success Suite – GCSE Science Modelled Exam Question Teaching Resources", price: "from £9.00", for: "exam technique, modelling answers", url: "https://payhip.com/b/kR0FT" }
+  - { name: "Seven editable GCSE Chemistry Paper 1 Cornell Style sheets", price: "£7.99", for: "chemistry revision", url: "https://payhip.com/b/WRrE3" }
+  - { name: "The Teaching Lab GCSE Chemistry Paper 1 Revision Set", price: "£5.99", for: "chemistry revision", url: "https://payhip.com/b/sKPSc" }
+  - { name: "TL – Blank template + diagram version", price: "£3.99", for: "Cornell notes, any topic", url: "https://payhip.com/b/XHpRd" }
+  - { name: "TL – Single blank editable Cornell-style template", price: "£2.49", for: "Cornell notes, any topic", url: "https://payhip.com/b/ib715" }
+  - { name: "1hr Coaching Call with Abigail Botchway", price: "£20.00", for: "middle leaders, ECTs, workload, leading change", url: "https://payhip.com/b/pVnPL" }
+
+free_resources:
+  - { name: "TL – Chemistry Paper 1 Mini Masterclass | AQA Combined Science Foundation | SEND-friendly", url: "https://payhip.com/b/PfA3m" }
+  - { name: "Success Suite Resources – Command Word Display", url: "https://payhip.com/b/6zEK7" }
+  - { name: "TL GCSE Chemistry Paper 1 Cornell Sheets", url: "https://payhip.com/b/o3sFP" }
+  - { name: "GCSE Home Revision Timetable builder", url: "https://payhip.com/b/GOMNL" }
+  - { name: "Data to Decisions: FREE BUNDLE", url: "https://payhip.com/b/35AOI" }
+
+# Real, current updates (curriculum changes, exam board news, CPD) you want to share.
+# The AI ONLY posts updates listed here, so it never invents news. Add a line + source when you have one.
+current_updates: []
+#  - "e.g. AQA has published ... (source: aqa.org.uk, Nov 2026)"
+
+# Goals in priority order: 1) reach and followers  2) email list  3) sales. Value always comes first.
+content_pillars:
+  - name: "value"
+    weight: 60
+    description: "Systems, checklists, how-tos and templates teachers and middle leaders can use tomorrow"
+  - name: "story"
+    weight: 10
+    description: "Lessons from running a science department: mistakes, what changed, honest reflections"
+  - name: "proof"
+    weight: 5
+    description: "Teachers using these routines and resources (from the proof list only)"
+  - name: "free_resource"
+    weight: 15
+    description: "Teach something useful, then point to a related FREE resource from free_resources (link in bio on Instagram)"
+  - name: "product"
+    weight: 10
+    description: "Teach something useful, then offer the matching paid product or coaching call as the shortcut"
+  - name: "update"
+    weight: 0
+    description: "Curriculum or teacher development news, ONLY from current_updates. Raise the weight when you add updates."
+
+hashtags:
+  core: ["#scienceteacher", "#ukteachers", "#teachersofinstagram", "#headofdepartment", "#teacherworkload"]
+  max_per_post: 10
+
+# Example posts in your style. The AI copies their rhythm and tone (not their topic).
+# Add your best-performing carousels here over time.
+style_examples:
+  - category: "Classroom systems"
+    cover_title: "What to put on your seating plan"
+    cover_subtitle: "Eight things that make it a teaching tool"
+    cover_hook: "A seating plan you cannot read at a glance is not doing its job."
+    points:
+      - { title: "Prior attainment", body: "Last assessment or KS2 data, whichever is more recent. It tells you whose work to check first during independent practice." }
+      - { title: "SEND and strategy", body: "Not just the code. The one strategy you will actually use for that student in this lesson." }
+      - { title: "EAL and stage", body: "Stage of English acquisition, not just the flag. A new arrival and a fluent bilingual student need completely different things." }
+      - { title: "Pupil premium", body: "Marked discreetly. These are the books you check first and the students you question first." }
+      - { title: "Medical flags", body: "Only what is relevant in a lab. Asthma, allergies, anything that changes what they can do in a practical." }
+      - { title: "Keep apart", body: "The pairs you already know about, and the ones the previous teacher warned you about. Ask before September, not after." }
+      - { title: "Strategic positioning", body: "Front and centre is not a punishment zone. It is where you put the students you need to see most often." }
+      - { title: "A photo if you can", body: "Names learned in week one buy you months. With five classes and a hundred and fifty students, photos are how that happens." }
+    closing_title: "A seating plan is a teaching tool"
+    closing_body: "If you only look at it once, in September, it is just a map. Rebuild it after every assessment and it starts doing real work."
+    closing_cta: "Save this before you build yours."
+
+# Look of the carousel slides (1080x1350). Matches your current template.
+design:
+  background: "#F2F2F2"
+  accent: "#CC2E36"
+  headline: "#111111"
+  subtitle: "#333333"
+  body: "#3A3A3A"
+  muted: "#8A8A8A"
+  track: "#D9D9D9"
+  fonts:
+    heavy: "config/fonts/Montserrat-ExtraBold.ttf"
+    bold: "config/fonts/Montserrat-Bold.ttf"
+    semibold: "config/fonts/Montserrat-SemiBold.ttf"
+    regular: "config/fonts/Montserrat-Regular.ttf"
+
+# Trial schedule (UK time). Teachers scroll in the evening and on Sunday; LinkedIn early morning.
+schedule:
+  timezone: "Europe/London"
+  instagram:  { days: [tue, thu, sun], time: "19:30" }
+  facebook:   { days: [tue, thu],      time: "19:00" }
+  linkedin:   { days: [wed],           time: "07:15" }
+
+ai:
+  model: "claude-opus-5-5"
+  effort: "high"
+  plan_days_ahead: 7
